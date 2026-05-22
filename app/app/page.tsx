@@ -385,7 +385,7 @@ export default function DashboardPage() {
   const graphTab = (
     <div className="grid gap-5 xl:grid-cols-[1.45fr_0.9fr]">
       <section className="soft-surface rounded-3xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5">
-        <div className="flex flex-col gap-4 lg:flex-row lg:items-start lg:justify-between">
+        <div className="flex flex-col gap-4">
           <div>
             <p className="text-sm font-bold uppercase tracking-wide text-honey">Grafik Harga</p>
             <h2 className="mt-1 text-2xl font-bold text-ink sm:text-3xl">
@@ -395,7 +395,7 @@ export default function DashboardPage() {
               {selectedPrice ? `${selectedPrice.materialType} ${formatNumber(selectedPrice.weight)} ${selectedPrice.weightUnit}` : "Pilih provider untuk melihat harga."}
             </p>
           </div>
-          <div className="grid gap-3 sm:grid-cols-2 lg:min-w-[460px]">
+          <div className="grid gap-3 sm:grid-cols-2">
             <Select
               loading={sourcesLoading}
               value={sourceName}
